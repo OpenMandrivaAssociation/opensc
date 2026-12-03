@@ -1,4 +1,5 @@
-%define major 6
+# 0.27 ships libopensc.so.13 and libsmm-local.so.13
+%define major 13
 %define libname %mklibname %{name} %{major}
 %define devname %mklibname -d %{name}
 
@@ -49,6 +50,7 @@ compatible cards.
 Summary:	Library for accessing SmartCard devices
 Group:		System/Libraries
 Obsoletes:	%{mklibname opensc 3} < %{EVRD}
+Obsoletes:	%{mklibname opensc 6} < %{EVRD}
 
 %description -n %{libname}
 %{name} is a library for accessing smart card devices using PC/SC Lite
