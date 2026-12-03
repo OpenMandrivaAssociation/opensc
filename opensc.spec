@@ -112,6 +112,7 @@ mkdir -p %{buildroot}%{_libdir}/pkcs11
 %{_bindir}/cardos-tool
 %{_bindir}/cryptoflex-tool
 %{_bindir}/dnie-tool
+%{_bindir}/dtrust-tool
 %{_bindir}/egk-tool
 %{_bindir}/eidenv
 %{_bindir}/iasecc-tool
