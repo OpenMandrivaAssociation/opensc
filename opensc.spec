@@ -119,7 +119,7 @@ mkdir -p %{buildroot}%{_libdir}/pkcs11
 %{_bindir}/opensc-explorer
 %{_bindir}/opensc-notify
 %{_bindir}/opensc-tool
-%{_bindir}/npa-tool
+# npa-tool is built only when OpenPACE is present. Cooker does not ship it.
 %{_bindir}/piv-tool
 %{_bindir}/pkcs11-tool
 %{_bindir}/pkcs15-crypt
